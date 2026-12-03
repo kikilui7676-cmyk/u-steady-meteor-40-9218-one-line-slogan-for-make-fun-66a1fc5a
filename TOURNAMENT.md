@@ -79,3 +79,17 @@ Round 3 winners (4): #18, #14, #06, #20
 
 ## FINAL SLOGAN
 "Build it. Beat them. Bank USDC. make.fun." — 41 chars
+
+## Ronde 2 — Turnamen mini sesi FIX (2026-12-03)
+Juara bertahan: "Build it. Beat them. Bank USDC. make.fun." (41 karakter)
+
+| # | Penantang | Hasil | Alasan |
+|---|-----------|-------|--------|
+| 1 | Ship it. Win it. Cash it. make.fun. (36) | KALAH | "Cash it" lebih kabur dari "Bank USDC"; hadiah konkret hilang. |
+| 2 | Build fast. Beat everyone. Bank USDC. (39) | KALAH | Tanpa nama brand di penutup; slogan kehilangan jangkar make.fun. |
+| 3 | Your idea. Our arena. Your USDC. make.fun. (42) | KALAH | Alur kepemilikan bagus tapi pasif, tanpa kata kerja pendorong. |
+| 4 | Build it. Beat them. Bank USDC. make.fun! (42) | KALAH | Tanda seru terasa berteriak; titik memberi rasa percaya diri yang tenang. |
+| 5 | One line. One build. One bag. make.fun. (39) | KALAH | Paralelisme rapi, tapi "bag" slang dan USDC + rivalitas hilang. |
+| 6 | Build. Battle. Bank. make.fun. (30) | KALAH | Paling ringkas dan aliteratif, tapi kehilangan "them" (rival) dan USDC. |
+
+Juara bertahan menang 6-0. Slogan TIDAK berubah.
